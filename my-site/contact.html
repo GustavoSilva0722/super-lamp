@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a demo – Rosterly</title>
+<meta name="description" content="Rosterly is an AI system that schedules hotel staff and allocates resources around real demand.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="index.html">Roster<span>ly</span></a>
+  <nav class="nav">
+    <a href="index.html#how">How it works</a>
+    <a href="about.html" >About</a>
+    <a class="btn" href="contact.html">Book a demo</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <p class="eyebrow">Contact</p>
+  <h1>Book a demo.</h1>
+  <p class="lead">Tell us about your property and we'll reply within one working day.</p>
+  <form id="contact-form">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Work email<input name="email" type="email" required autocomplete="email"></label>
+    <label>Hotel name<input name="hotel" required></label>
+    <label>Number of rooms
+      <select name="rooms"><option>Under 50</option><option>50 to 150</option><option>150 to 400</option><option>Over 400</option></select>
+    </label>
+    <label>What's hardest about scheduling today?<textarea name="msg" rows="4"></textarea></label>
+    <button class="btn accent" type="submit">Request demo</button>
+    <p class="note" id="form-note" aria-live="polite"></p>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Rosterly. Scheduling for hotels.</span>
+  <span><a href="about.html">About</a> · <a href="contact.html">Contact</a></span>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
